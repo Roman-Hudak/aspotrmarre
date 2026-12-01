@@ -1,9 +1,10 @@
 name: Update Festool XML Feed
 
 on:
-  schedule:
-    # Kazdy den o polnoci (CET = 23:00 UTC)
-    - cron: '0 23 * * *'
+  # Nocny beh vypnuty 2026-12-01 (na zapnutie odkomentuj)
+  # schedule:
+  #   # Kazdy den o polnoci (CET = 23:00 UTC)
+  #   - cron: '0 23 * * *'
   workflow_dispatch:
 
 permissions:
